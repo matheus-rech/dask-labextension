@@ -1,4 +1,12 @@
 {
   "extends": "./tsconfig",
-  "include": [".eslintrc.js", "*", "src/*"]
+  "include": [
+    ".eslintrc.js",
+    "*",
+    "src/*"
+  ],
+  "compilerOptions": {
+    "noUnusedLocals": false,
+    "noUnusedParameters": false
+  }
 }
